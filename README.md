@@ -6,6 +6,7 @@ A personal dashboard with a 3D felt-style homepage. Snap, pick a stone, and open
 
 - Best viewed on a laptop or desktop.
 - Everything shown is sample data. You can add and edit items; reloading the page resets them.
+- Sound starts after your first click. Turn it off with the speaker button at the top right.
 - Nothing you type leaves your browser.
 - Built with plain JavaScript and Three.js.
 
